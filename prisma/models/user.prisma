@@ -14,16 +14,5 @@ model User {
     updatedAt DateTime @updatedAt
 }
 
-enum Role {
-    USER
-    RIDER
-    MANAGER
-    ADMIN
-}
 
-enum Status {
-    PENDING
-    ACTIVE
-    SUSPENDED
-    INACTIVE
-}
+

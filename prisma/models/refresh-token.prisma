@@ -1,0 +1,8 @@
+model RefreshToken {
+    id String @id @default(uuid())
+    token String @unique
+    userId String
+    expiryDate DateTime
+    createdAt DateTime @default(now())
+    updatedAt DateTime @updatedAt
+}

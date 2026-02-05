@@ -6,7 +6,7 @@ export class CreateUserDto {
     @IsNotEmpty()
     name: string;
 
-    @IsEmail()
+    @IsString()
     @IsNotEmpty()
     email: string;
 
@@ -14,5 +14,8 @@ export class CreateUserDto {
     @IsNotEmpty()
     password: string;
 
+    @IsEnum(Status)
+    // @IsNotEmpty()
+    status: Status;
 
 }

@@ -1,0 +1,4 @@
+enum RiderAvailability {
+    ONLINE
+    OFFLINE
+}

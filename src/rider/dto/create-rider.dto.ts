@@ -1,4 +1,4 @@
-import { IsNotEmpty, IsString, IsEnum } from "class-validator";
+import { IsNotEmpty, IsString, IsEnum, IsOptional } from "class-validator";
 import { Status, RiderAvailability } from "generated/prisma/enums";
 
 export class CreateRiderDto {
@@ -7,6 +7,7 @@ export class CreateRiderDto {
     userId: string;
 
     @IsEnum(Status)
+    @IsOptional()
     status: Status;
 
     @IsString()
@@ -18,6 +19,7 @@ export class CreateRiderDto {
     address: string;
 
     @IsEnum(RiderAvailability)
+    @IsOptional()
     availability: RiderAvailability;
 
 }

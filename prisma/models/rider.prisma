@@ -11,7 +11,3 @@ model Rider {
     updatedAt DateTime @updatedAt
 }
 
-enum RiderAvailability {
-    ONLINE
-    OFFLINE
-}
