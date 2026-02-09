@@ -154,7 +154,7 @@ export class AuthenticationService {
 
    async logout(req) {
       try {
-
+         
       } catch (error) {
 
       }

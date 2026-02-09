@@ -1,14 +1,20 @@
-import { IsString, IsEnum } from "class-validator";
+import { IsString, IsEnum, IsOptional } from "class-validator";
 import { BookingStatus } from "generated/prisma/enums";
 
 export class CreateBookingDto {
     @IsString()
-    userId: string;
+    @IsOptional()
+    userId?: string;
 
     @IsString()
-    riderId: string;
+    @IsOptional()
+    riderId?: string;
+
+    @IsString()
+    info: string;
 
     @IsEnum(BookingStatus)
+    @IsOptional()
     status: BookingStatus;
 
 }

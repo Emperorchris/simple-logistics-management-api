@@ -1,9 +1,10 @@
 model Booking{
     id String @id @default(uuid())
-    rider Rider @relation(fields: [riderId], references: [id])
-    riderId String
-    user User @relation(fields: [userId], references: [id])
-    userId String
+    rider Rider? @relation(fields: [riderId], references: [id])
+    riderId String?
+    user User? @relation(fields: [userId], references: [id])
+    userId String?
+    info String
     status BookingStatus @default(PENDING)
     createdAt DateTime @default(now())
     updatedAt DateTime @updatedAt
